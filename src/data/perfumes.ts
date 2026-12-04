@@ -11,7 +11,7 @@ import type {
 export const PERFUMES: Perfume[] = rawPerfumes as Perfume[];
 
 export const DEFAULT_SELLER_CONFIG: SellerConfig = {
-  vendedor: 'Delirium Perfumería',
+  vendedor: 'OBSESSIA',
   whatsapp: '573052439629',
   ciudadOrigen: 'Colombia',
 };

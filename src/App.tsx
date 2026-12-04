@@ -258,9 +258,9 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
           <a
             href="#inicio"
-            className="font-editorial text-2xl sm:text-[26px] font-semibold tracking-tight text-[#171614] whitespace-nowrap shrink-0"
+            className="font-editorial text-2xl sm:text-[26px] font-semibold tracking-[0.12em] text-[#171614] whitespace-nowrap shrink-0"
           >
-            Delirium Perfumería
+            OBSESSIA
           </a>
 
           <nav
@@ -801,7 +801,7 @@ export default function App() {
           )}
         </section>
 
-        {/* Section 4: How to Order (Delirium Partners Transparent Chat Flow) */}
+        {/* Section 4: How to Order (OBSESSIA Transparent Chat Flow) */}
         <section id="como-pedir" className="scroll-mt-20 border-t border-[#EAE6DE] bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div className="max-w-2xl">
@@ -851,8 +851,8 @@ export default function App() {
       <footer className="border-t border-[#EAE6DE] bg-[#FAF9F6] pb-20 sm:pb-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
-            <p className="font-editorial text-xl font-semibold text-[#171614]">
-              Delirium Perfumería
+            <p className="font-editorial text-xl font-semibold tracking-[0.12em] text-[#171614]">
+              OBSESSIA
             </p>
             <p className="text-xs text-[#6B655D] mt-1">
               473 referencias · Catálogo actualizado · Pedidos y asesoría al{' '}
