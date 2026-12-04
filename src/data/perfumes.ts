@@ -11,9 +11,9 @@ import type {
 export const PERFUMES: Perfume[] = rawPerfumes as Perfume[];
 
 export const DEFAULT_SELLER_CONFIG: SellerConfig = {
-  vendedor: 'Delirium Perfumería',
+  vendedor: 'Alba & Mirra',
   whatsapp: '573052439629',
-  ciudadOrigen: 'Colombia',
+  ciudadOrigen: 'Medellín, Colombia',
 };
 
 export const CATEGORIES: { id: PerfumeCategory; label: string; subtitle: string }[] = [

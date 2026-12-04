@@ -57,7 +57,7 @@ const INITIAL_FILTERS: CatalogFilters = {
 };
 
 const PAGE_SIZE = 36;
-const CART_STORAGE_KEY = 'delirium_perfumes_cart_v1';
+const CART_STORAGE_KEY = 'alba_mirra_perfumes_cart_v1';
 
 const HERO_SPOTLIGHT_SLUGS = [
   'lattafa-khamrah-eau-de-parfum',
@@ -260,7 +260,7 @@ export default function App() {
             href="#inicio"
             className="font-editorial text-2xl sm:text-[26px] font-semibold tracking-tight text-[#171614] whitespace-nowrap shrink-0"
           >
-            Delirium Perfumería
+            Alba &amp; Mirra
           </a>
 
           <nav
@@ -318,7 +318,7 @@ export default function App() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               <div className="lg:col-span-6">
                 <p className="text-xs sm:text-sm text-[#8F6D3F] font-medium tracking-wide">
-                  Catálogo Oficial · 473 referencias disponibles · 95 casas perfumistas
+                  Catálogo Exclusivo · 473 referencias · Envíos desde Medellín
                 </p>
 
                 <h1 className="mt-3 text-4xl sm:text-5xl lg:text-[56px] font-semibold leading-[1.06] tracking-tight text-[#171614] [text-wrap:balance]">
@@ -801,7 +801,7 @@ export default function App() {
           )}
         </section>
 
-        {/* Section 4: How to Order (Delirium Partners Transparent Chat Flow) */}
+        {/* Section 4: How to Order (Transparent WhatsApp Chat Flow) */}
         <section id="como-pedir" className="scroll-mt-20 border-t border-[#EAE6DE] bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div className="max-w-2xl">
@@ -852,10 +852,10 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
             <p className="font-editorial text-xl font-semibold text-[#171614]">
-              Delirium Perfumería
+              Alba &amp; Mirra
             </p>
             <p className="text-xs text-[#6B655D] mt-1">
-              473 referencias · Catálogo actualizado · Pedidos y asesoría al{' '}
+              473 referencias · Envíos en Medellín y toda Colombia · Pedidos y asesoría al{' '}
               <a
                 href={generalWhatsAppUrl}
                 target="_blank"

@@ -285,7 +285,7 @@ export function buildShareableUrl(
   if (cleanPhone && cleanPhone !== '573052439629') {
     url.searchParams.set('wa', cleanPhone);
   }
-  if (config.vendedor && config.vendedor !== 'Delirium Perfumería') {
+  if (config.vendedor && config.vendedor !== 'Alba & Mirra') {
     url.searchParams.set('vendedor', config.vendedor);
   }
   if (perfumeSlug) {
